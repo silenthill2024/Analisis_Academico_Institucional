@@ -1,0 +1,61 @@
+# Entregables del Proyecto Jose Ramon Caro Salas IDSM31
+
+Para la entrega final del proyecto se creó un repositorio que contiene todos los archivos generados durante el proceso de análisis, modelado y visualización de datos académicos.
+
+link del repositorio: https://github.com/silenthill2024/Analisis_Academico_Institucional.git
+
+## Estructura del Repositorio
+
+Analisis_Academico_Institucional/
+│   └── RA_Academico_Jose_Ramon_Caro_Salas.xlsx
+│   └── Ra_Dataset_datos_estado_Jose_Ramon_Caro_Salas.pbix
+│   └── U2 Resultado de Aprendizaje Jose Ramon Caro Salas.pdf
+└── Nota_importante.md
+```
+
+## Descripción de los Archivos
+
+### RA_Academico_Jose_Ramon_Caro_Salas.xlsx
+
+Archivo de Excel que contiene los datos preprocesados y organizados bajo un modelo dimensional. El libro incluye las siguientes hojas:
+
+* Fact_RendimientoAcademico
+* Dim_Estudiante
+* Dim_Materia
+* Dim_Docente
+* Dim_Programa
+* Dim_Periodo
+
+Los datos fueron sometidos a procesos de limpieza, incluyendo eliminación de valores nulos, eliminación de registros duplicados, corrección de errores ortográficos y validación de tipos de datos.
+
+### Ra_Dataset_datos_estado_Jose_Ramon_Caro_Salas.pbix
+
+Archivo desarrollado en Power BI Desktop que contiene:
+
+* Modelo de datos.
+* Relaciones entre tablas.
+* Gráficos y visualizaciones.
+
+Este dashboard permite responder las preguntas de negocio planteadas en el caso de estudio.
+
+### U2 Resultado de Aprendizaje Jose Ramon Caro Salas.pdf
+
+Documento que describe el desarrollo completo del proyecto, incluyendo:
+
+* Introducción.
+* Diseño del Data Warehouse.
+* Fuentes y tipos de datos.
+*Creación de esquema en MySQL workbrench
+* Técnicas de limpieza de datos.
+* Configuración del modelo 
+* Desarrollo del dashboard.
+* Resultados obtenidos.
+* Conclusiones.
+
+### Nota importante.md
+
+Archivo de documentación general del proyecto que explica la estructura del repositorio y los archivos incluidos.
+
+```
+```
+
